@@ -1,0 +1,151 @@
+{
+    "$schema": "https://biomejs.dev/schemas/2.3.5/schema.json",
+    "assist": {
+        "actions": {
+            "source": {
+                "organizeImports": "on",
+                "useSortedAttributes": {
+                    "options": {
+                        "sortOrder": "natural"
+                    }
+                },
+                "useSortedKeys": "on"
+            }
+        },
+        "enabled": true
+    },
+    "css": {
+        "parser": {
+            "tailwindDirectives": true
+        }
+    },
+    "files": { "ignoreUnknown": false },
+    "formatter": {
+        "attributePosition": "auto",
+        "bracketSameLine": false,
+        "bracketSpacing": true,
+        "enabled": true,
+        "expand": "auto",
+        "formatWithErrors": false,
+        "includes": ["**", "!resources/views/mail/*"],
+        "indentStyle": "space",
+        "indentWidth": 4,
+        "lineEnding": "lf",
+        "lineWidth": 120,
+        "useEditorconfig": true
+    },
+    "html": { "formatter": { "selfCloseVoidElements": "always" } },
+    "javascript": {
+        "formatter": {
+            "arrowParentheses": "always",
+            "attributePosition": "auto",
+            "bracketSameLine": false,
+            "bracketSpacing": true,
+            "jsxQuoteStyle": "double",
+            "quoteProperties": "asNeeded",
+            "quoteStyle": "single",
+            "semicolons": "always",
+            "trailingCommas": "all"
+        }
+    },
+    "linter": {
+        "enabled": true,
+        "rules": {
+            "complexity": {
+                "noForEach": "error",
+                "useSimplifiedLogicExpression": "error"
+            },
+            "correctness": {
+                "noGlobalDirnameFilename": "error",
+                "noNestedComponentDefinitions": "error",
+                "noReactPropAssignments": "error",
+                "noRenderReturnValue": "error",
+                "useExhaustiveDependencies": "error",
+                "useHookAtTopLevel": "error",
+                "useJsxKeyInIterable": {
+                    "options": {
+                        "checkShorthandFragments": true
+                    }
+                },
+
+                "useUniqueElementIds": "error"
+            },
+            "nursery": {
+                "noDuplicateDependencies": "error",
+                "noUselessCatchBinding": "error",
+                "useMaxParams": "error",
+                "useSortedClasses": {
+                    "fix": "safe",
+                    "level": "error"
+                }
+            },
+            "performance": {
+                "noDelete": "error",
+                "useTopLevelRegex": "error"
+            },
+            "recommended": true,
+            "style": {
+                "noCommonJs": "error",
+                "noEnum": "error",
+                "noMagicNumbers": "error",
+                "noNamespace": "error",
+                "noNegationElse": "error",
+                "noRestrictedImports": {
+                    "options": {
+                        "paths": {
+                            "react": {
+                                "importNames": ["default", "*"],
+                                "message": "Do not import React directly. Use named imports instead."
+                            }
+                        }
+                    }
+                },
+                "noShoutyConstants": "error",
+                "noSubstr": "error",
+                "noUnusedTemplateLiteral": "error",
+                "noUselessElse": "error",
+                "noValueAtRule": "error",
+                "useAsConstAssertion": "error",
+                "useAtIndex": "error",
+                "useCollapsedElseIf": "error",
+                "useCollapsedIf": "error",
+                "useComponentExportOnlyModules": "error",
+                "useConsistentArrayType": "error",
+                "useConsistentCurlyBraces": "error",
+                "useConsistentMemberAccessibility": {
+                    "options": {
+                        "accessibility": "explicit"
+                    }
+                },
+                "useConsistentTypeDefinitions": {
+                    "fix": "safe",
+                    "level": "error"
+                },
+                "useDefaultParameterLast": "error",
+                "useExplicitLengthCheck": "error",
+                "useFilenamingConvention": "error",
+                "useForOf": "error",
+                "useFragmentSyntax": "error",
+                "useNamingConvention": "error",
+                "useNumberNamespace": "error",
+                "useNumericSeparators": "error",
+                "useReactFunctionComponents": "error",
+                "useReadonlyClassProperties": "error",
+                "useSelfClosingElements": "error",
+                "useThrowNewError": "error",
+                "useThrowOnlyError": "error",
+                "useTrimStartEnd": "error",
+                "useUnifiedTypeSignatures": "error"
+            },
+            "suspicious": {
+                "noEmptyBlockStatements": "error",
+                "noUnknownAtRules": "off",
+                "useAwait": "error",
+                "useErrorMessage": "error",
+                "useNumberToFixedDigitsArgument": "error"
+            }
+        }
+    },
+    "overrides": [{ "formatter": { "indentWidth": 2 }, "includes": ["**/*.yml", "**/*.yaml"] }],
+    "vcs": { "clientKind": "git", "enabled": true, "useIgnoreFile": true }
+}
